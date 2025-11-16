@@ -1,0 +1,98 @@
+body{
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header{
+   background-color:  #3dd0ac;
+   height: 500px;
+   text-align: center;
+   background-image: url(images/tree.png);
+   background-repeat: no-repeat;
+   background-size: 27%;
+   background-position: 5px;
+   box-shadow: 0 0 20px rgba(0,0,0,.2) ;
+}
+
+
+nav{
+   width: 800px;
+   margin: 0 auto;
+}
+
+
+#menu ul {
+   padding: 0px;
+   position: relative;
+   top:5px;
+   right: 7px;
+}
+#menu li {
+   display: inline-block;
+   font-size: 20px;
+   margin-left: 45px;
+}
+#menu li a {
+   text-decoration: none;
+   color: #ffffff;
+   text-transform: uppercase; 
+   display: flex;
+   align-items: center;
+}
+
+
+#menu li a svg {
+   width:20px;
+   height: 20px;
+}
+
+
+#menu li a:hover {
+   color: #000000;
+   text-decoration: underline;
+   text-transform: uppercase; 
+}
+#menu li a.active {
+   color: #3dd0ac;
+   background-color: white;
+   border-radius: 2.5px;
+   text-transform: uppercase;
+}
+nav a:visited {
+   text-transform: uppercase;   
+   color: white;             
+}
+
+
+header p{
+   color: #ffffff;
+   font-size: 45px;
+   margin-top:350px;
+}
+
+
+section{
+   padding: 10px;
+   width: 760px;
+   color: rgb(104, 104, 104);
+   margin-left: 370px;
+}
+section h1{
+   font-size:45px;
+   word-spacing: 4px;
+   text-align: center;
+}
+section p{
+   font-size: 18px;
+   padding: 10px 0px;
+}
+
+
+footer{
+   padding:10px;
+   height:40px;
+   background-color: #3dd0ac;
+   color: #ffffff;
+   text-align: center;
+   box-shadow: 0 0 20px rgba(0,0,0,.2) ;
+}
